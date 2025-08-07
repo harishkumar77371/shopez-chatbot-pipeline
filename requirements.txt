@@ -1,0 +1,16 @@
+openai
+langchain==0.1.17
+langchain-community==0.0.21
+pinecone
+python-dotenv
+tqdm
+tiktoken
+sentence-transformers
+
+
+#Required for FastAPI server
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+

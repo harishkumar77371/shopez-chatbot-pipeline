@@ -1,0 +1,219 @@
+# 🛒 **ShopEZ - Comprehensive FAQ Document**
+
+## Section 1: Orders & Order Management
+
+### Q: How do I place an order on ShopEZ?
+
+To place an order, simply browse our product catalog, add desired items to your cart, and proceed to checkout. During checkout, you'll be prompted to provide shipping and payment information. Once confirmed, you will receive an order confirmation email with a unique order ID.
+
+### Q: Can I modify or cancel my order after placing it?
+
+Yes, but only if the order hasn’t been processed or shipped. You can cancel or modify your order within 1 hour of placing it by visiting your account’s “Orders” section and selecting “Modify” or “Cancel”. Once an order is marked as “Processing” or “Shipped,” it cannot be modified.
+
+### Q: What is the maximum quantity I can order per product?
+
+Most products allow a maximum of 5 units per customer to prevent bulk buying and ensure fair distribution. For high-demand items or promotional offers, limits may be reduced to 1–3 units per user.
+
+### Q: How can I apply a promo code?
+
+You can enter a promo code during the checkout process. If valid, the discount will be applied immediately to your order total. Please note that only one promo code can be applied per order.
+
+---
+
+## Section 2: Shipping & Delivery
+
+### Q: What shipping methods do you offer?
+
+We offer:
+
+* **Standard Shipping** (4–6 business days)
+* **Express Shipping** (1–2 business days)
+* **Same-Day Delivery** (available in select metro areas)
+
+Shipping methods vary based on location and item availability.
+
+### Q: How much does shipping cost?
+
+* Orders over ₹999 qualify for free standard shipping.
+* Express shipping: ₹149
+* Same-day delivery: ₹199
+
+Shipping charges are calculated at checkout based on your selected shipping method and location.
+
+### Q: Do you ship internationally?
+
+Yes. ShopEZ currently ships to over 20 countries, including the US, UK, Canada, Australia, and most of Europe. International shipping fees and duties are calculated during checkout.
+
+### Q: Can I change my shipping address after placing an order?
+
+If your order has not yet been shipped, you can change the shipping address from your order details page. Once shipped, address changes are not possible.
+
+---
+
+## Section 3: Order Tracking
+
+### Q: How do I track my order?
+
+You can track your order from your ShopEZ account dashboard. After your order is shipped, you’ll receive an email and/or SMS with a tracking link. You can also use the “Track Order” feature on our homepage with your order ID and registered email.
+
+### Q: My tracking status hasn’t updated in a few days. What should I do?
+
+Sometimes tracking updates are delayed due to courier network issues. If your status remains unchanged for over 3 business days, please contact our customer support team.
+
+### Q: What should I do if my package is marked delivered but I haven’t received it?
+
+First, check with neighbors or your building manager. If the package is still missing after 24 hours, report the issue via your account or contact support for assistance.
+
+---
+
+## Section 4: Returns, Refunds & Replacements
+
+### Q: What is your return policy?
+
+We offer a **7-day return policy** for most items. Items must be unused, in original packaging, and accompanied by proof of purchase. Certain items like innerwear, beauty products, and perishables are non-returnable.
+
+### Q: How do I initiate a return?
+
+Go to your account’s “Orders” section, select the item, and click on “Return”. Choose the reason and follow the on-screen instructions. A courier will be scheduled to pick up the product.
+
+### Q: When will I receive my refund?
+
+Refunds are processed within 3–5 business days after the returned item is received and quality-checked. Refunds are credited to the original payment method.
+
+### Q: Can I exchange a product instead of returning it?
+
+Yes, if the item is eligible for replacement. The replacement process is similar to returns. Once your return is picked up and verified, a replacement order will be processed.
+
+---
+
+## Section 5: Payments & Billing
+
+### Q: What payment methods are accepted?
+
+We accept:
+
+* Credit/Debit Cards (Visa, Mastercard, Rupay)
+* UPI (Google Pay, PhonePe, Paytm, etc.)
+* Net Banking
+* Cash on Delivery (COD) – up to ₹5,000
+* Wallets (Amazon Pay, Mobikwik)
+
+### Q: Is Cash on Delivery available?
+
+Yes, COD is available on most items for orders below ₹5,000. A small handling fee (₹25) may apply.
+
+### Q: What should I do if my payment fails?
+
+If your payment fails:
+
+* Check your internet connection
+* Retry with a different payment method
+* If money is debited but order isn’t placed, the amount will be auto-refunded within 7 business days
+
+### Q: Do you provide GST invoices?
+
+Yes. GST-compliant invoices are available for all purchases. Download the invoice from your order history page.
+
+---
+
+## Section 6: 🛒 Products & Recommendations
+
+### Q: How can I find the right product?
+
+Use our intelligent search bar or filters (brand, price, ratings, etc.). You can also chat with our **AI Buyer Assistant Bot** for personalized suggestions based on your needs.
+
+### Q: Are your products genuine?
+
+Absolutely. We source products directly from brands or verified distributors. All products undergo strict quality checks before dispatch.
+
+### Q: Can I get notified about restocked or new products?
+
+Yes, you can subscribe to restock alerts on product pages and enable push/email notifications in your account settings.
+
+---
+
+## Section 7: Invoices & Documentation
+
+### Q: Where can I download my invoice?
+
+Invoices are available under each order in your account. Go to “My Orders” > “View Order” > “Download Invoice”.
+
+### Q: Can I change the billing address on the invoice?
+
+No, billing details once submitted cannot be changed post-purchase for legal compliance.
+
+---
+
+## Section 8: Account & Security
+
+### Q: How do I create a ShopEZ account?
+
+Click “Sign Up” on the top-right of our homepage. You can register using your email or mobile number. Alternatively, sign up using your Google or Apple ID.
+
+### Q: I forgot my password. How can I reset it?
+
+Click “Forgot Password” on the login page, enter your registered email or mobile number, and follow the instructions to reset your password securely.
+
+### Q: How is my data secured?
+
+We use SSL encryption, two-factor authentication (2FA), and regular security audits to ensure your data is protected. We are also GDPR and ISO 27001 compliant.
+
+---
+
+## Section 9: Customer Support
+
+### Q: How do I contact ShopEZ customer support?
+
+You can reach us via:
+
+* Live Chat: 24/7 available on our site
+* Email: [support@shopez.com](mailto:support@shopez.com)
+* Phone: 1800-000-123 (9 AM to 9 PM IST)
+
+### Q: Do you have a chatbot?
+
+Yes! Our AI-powered Buyer Assistant Bot can answer most queries instantly — from order tracking to return eligibility and product suggestions.
+
+---
+
+## Section 10: Mobile App
+
+### Q: Does ShopEZ have a mobile app?
+
+Yes. Download the ShopEZ app on iOS and Android for a faster, more personalized shopping experience, push alerts, and app-only offers.
+
+### Q: Is it safe to shop via the mobile app?
+
+Yes, our mobile app uses the same security infrastructure as our website. Additionally, it supports biometric login for added safety.
+
+---
+
+## Section 11: Subscription & Memberships
+
+### Q: What is ShopEZ Prime?
+
+ShopEZ Prime is our paid membership that offers:
+
+* Free express delivery
+* Early access to sales
+* Exclusive discounts
+
+It costs ₹499/year and is billed annually.
+
+### Q: Can I cancel my Prime membership?
+
+Yes. You can cancel anytime from your account. If canceled within 7 days of activation and benefits haven’t been used, a full refund is issued.
+
+---
+
+## Section 12: Technical Issues
+
+### Q: I’m unable to log in. What should I do?
+
+Clear your browser cache and cookies, or try logging in from another device. If the problem persists, use the “Forgot Password” option or contact support.
+
+### Q: My order isn’t showing in my account.
+
+Ensure you’re logged in with the correct email/phone. If the issue continues, reach out to our support team with your order ID and payment reference.
+
+---
